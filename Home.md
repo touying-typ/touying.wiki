@@ -13,6 +13,8 @@ empty.
 
 并不复杂的 Typst 讲座 - Typst is Simple
 
+Author: [OrangeX4](https://github.com/OrangeX4)
+
 [PDF](https://github.com/OrangeX4/typst-talk/releases/latest/download/typst-talk.pdf) [Source](https://github.com/OrangeX4/typst-talk)
 
 ![image](https://github.com/touying-typ/touying/assets/34951714/11dbeb44-1829-492d-9855-01a4c984db6c)
@@ -21,6 +23,8 @@ empty.
 ### SCNU本科学位幻灯片模板
 
 引导大语言模型生成计算机可解析内容
+
+Author: [HK-SHAO](https://github.com/HK-SHAO)
 
 [PDF](https://chinaxiv.org/user/download.htm?uuid=d4c47b31-b967-4b4b-84ed-cd392db8c2c9) [Source](https://github.com/HK-SHAO/SCNU-Typst-Template)
 
