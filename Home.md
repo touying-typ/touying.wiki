@@ -15,7 +15,7 @@ empty.
 
 Author: [OrangeX4](https://github.com/OrangeX4)
 
-[PDF](https://github.com/OrangeX4/typst-talk/releases/latest/download/typst-talk.pdf) [Source](https://github.com/OrangeX4/typst-talk)
+[PDF](https://github.com/OrangeX4/typst-talk/releases/latest/download/typst-talk.pdf) [Source](https://github.com/OrangeX4/typst-talk) [Online](https://orangex4.github.io/typst-talk/)
 
 ![image](https://github.com/touying-typ/touying/assets/34951714/11dbeb44-1829-492d-9855-01a4c984db6c)
 
