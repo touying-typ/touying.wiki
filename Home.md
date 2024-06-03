@@ -29,3 +29,11 @@ Author: [HK-SHAO](https://github.com/HK-SHAO)
 [PDF](https://chinaxiv.org/user/download.htm?uuid=d4c47b31-b967-4b4b-84ed-cd392db8c2c9) [Source](https://github.com/HK-SHAO/SCNU-Typst-Template)
 
 ![image](https://github.com/touying-typ/touying/assets/34951714/4bab94c9-b1f3-4a3f-9c4a-4e9984072b5e)
+
+
+### BUAA 幻灯片模板
+
+[Source](https://github.com/Coekjan/touying-buaa) [Online](https://coekjan.github.io/touying-buaa)
+
+![image](https://github.com/touying-typ/touying/assets/69834864/8438eb98-5856-4d99-b741-130e52be63ee)
+
