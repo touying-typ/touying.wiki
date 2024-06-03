@@ -33,6 +33,10 @@ Author: [HK-SHAO](https://github.com/HK-SHAO)
 
 ### BUAA 幻灯片模板
 
+> 借鉴于 https://github.com/QuadnucYard/touying-theme-seu
+
+Author: [Yip Coekjan](https://github.com/Coekjan)
+
 [Source](https://github.com/Coekjan/touying-buaa) [Online](https://coekjan.github.io/touying-buaa)
 
 ![image](https://github.com/touying-typ/touying/assets/69834864/8438eb98-5856-4d99-b741-130e52be63ee)
