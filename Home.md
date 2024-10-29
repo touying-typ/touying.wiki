@@ -4,8 +4,14 @@ Touying offers the gallery page via wiki, where you can browse elegant slides cr
 
 ## English
 
-empty.
+### Lectures on Type Theory
 
+Author: [Ridan Vandenbergh](https://github.com/zeroeightysix/)
+
+[PDF](https://github.com/zeroeightysix/tt-lectures/releases/download/1/lecture_1_slides.pdf)
+[Source](https://github.com/zeroeightysix/tt-lectures)
+
+![image](https://github.com/user-attachments/assets/e5e5e292-5636-45d5-bbb5-430acd02c822)
 
 ## Chinese
 
