@@ -1,3 +1,7 @@
+For the real wiki please see [The official Touying Docs](https://touying-typ.github.io/) instead.
+
+The remaining page is reserved for a Gallery, showcasing stuff you made with touying.
+
 ## Touying Gallery
 
 Touying offers the gallery page via wiki, where you can browse elegant slides created by Touying users. You're also encouraged to contribute your own beautiful slides here!
